@@ -12,6 +12,8 @@ Geospatial Route Recommendation | 三重県鳥羽市
 - **[推薦経路の閲覧](https://sophqft.github.io/geospatial-route-recommendation/route_explorer.html)** — 119組の出発地・目的地に対する推薦経路の比較
 - [分析・解説Notebook](notebooks/route_recommendation.ipynb) ｜ [経路推薦アルゴリズムの実装](src/routing.py)
 
+**その他の技術成果：[ML / Math Learning Notes](https://github.com/sophQFT/ml-math-learning-notes)** — 機械学習・生成モデル・LLM・数理統計の解説資料と技術検証
+
 ![推薦経路の比較例](docs/assets/example_route.png)
 
 ## 主な技術的成果
@@ -109,6 +111,18 @@ uv run python scripts/build_docs.py
 OpenStreetMap、国土数値情報（道路）、道路交通センサス（令和3年度）、観光協会等の公開情報、およびチームが公開道路情報に基づいて行った112通りの道路評価を用いる。出発地・目的地は公開地点を使用する。データの出典と利用条件は[DATA_SOURCES.md](DATA_SOURCES.md)に記載する。
 
 道路評価には主観性があり、評価済みの通りは全体の約12%である。係数・速度は仮定値であり、利用者の選好データによる推定や所要時間の実測は行っていない。利用者の満足度や交通環境の安全性も検証していない。一方通行・通行可否はOpenStreetMapの情報に基づく。
+
+## 関連成果 — ML / Math Learning Notes
+
+機械学習・深層学習の数理的な解説資料、論文紹介、実装・技術検証の成果を別のリポジトリにまとめている。
+
+- DSPyによるAIエージェントのツール利用最適化（実行履歴の評価とGEPAによる指示文の改善）
+- 変分オートエンコーダ（VAE）の理論とMNISTによる実装例
+- 拡散モデル（DDPM）の理論と学習目的関数の導出
+- Energy-Based Modelに基づくLLMのハルシネーション検出に関する論文紹介
+- Softmax回帰・CNN・数理統計学・統計力学
+
+**[ML / Math Learning Notes — GitHub Repository](https://github.com/sophQFT/ml-math-learning-notes) ｜ [Portfolio Site](https://sophqft.github.io/ml-math-learning-notes/)**
 
 ## ライセンス
 
