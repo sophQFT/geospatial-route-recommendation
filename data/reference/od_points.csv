@@ -1,0 +1,39 @@
+point_id,name,kind,lon,lat,area,source
+H01,鳥羽駅,hub,136.842658,34.486899,mainland,OSM node/8172707409
+H02,中之郷駅,hub,136.845551,34.479706,mainland,OSM node/8172239898
+H03,志摩赤崎駅,hub,136.842094,34.470121,mainland,OSM node/8172244632
+H04,船津駅,hub,136.841853,34.456865,mainland,OSM node/8172244631
+H05,鳥羽マリンターミナル,hub,136.844940,34.490310,mainland,OSM way/183719455
+H06,中之郷桟橋（市営定期船）,hub,136.846329,34.477152,mainland,OSM way/464480779
+H11,答志港,hub,136.903494,34.530394,toshijima,OSM way/1034962090（定期船航路の端点）
+H12,和具港,hub,136.897948,34.522448,toshijima,OSM way/1034962090（定期船航路の端点）
+H13,桃取港,hub,136.852137,34.514235,toshijima,OSM way/1034962098（定期船航路の端点）
+S01,鳥羽水族館,spot,136.845413,34.481934,mainland,OSM way/183967154
+S02,ミキモト真珠島（真珠博物館）,spot,136.846901,34.483730,mainland,OSM way/183562514
+S03,鳥羽みなとまち文学館,spot,136.840552,34.482397,mainland,OSM node/1944360872
+S04,門野幾之進記念館,spot,136.843962,34.484998,mainland,OSM node/1939769310
+S05,賀多神社,spot,136.839861,34.483407,mainland,OSM node/4595793079
+S06,大山祇神社,spot,136.842845,34.482692,mainland,OSM way/1116420000
+S07,鳥羽湾めぐり・イルカ島 のりば,spot,136.845262,34.484005,mainland,OSM node/6447116113
+S08,市民の森公園,spot,136.848810,34.470656,mainland,OSM way/479211995
+S09,鳥羽中央公園,spot,136.851866,34.468780,mainland,OSM way/362218316
+S10,伊射波神社,spot,136.874490,34.472918,mainland,OSM way/714311909
+S11,満留山神社,spot,136.870883,34.464358,mainland,OSM node/7659977156
+S12,白瀧大明神,spot,136.837101,34.456434,mainland,OSM node/12631683418
+S13,白言寺,spot,136.840286,34.455791,mainland,OSM node/2612117906
+S14,佐田浜東公園,spot,136.844673,34.487005,mainland,OSM way/459672748
+S15,小浜漁港・三ツ島の眺望,spot,136.834408,34.499869,mainland,https://www.iseshima-kanko.jp/spot/1581
+S16,加楽音気神社,spot,136.834955,34.491109,mainland,https://www.kankomie.or.jp/spot/22240
+S17,日和山,spot,136.840387,34.484777,mainland,https://www.iseshima-kanko.jp/spot/1631
+S18,鳥羽城跡・城山公園,spot,136.843772,34.482452,mainland,https://www.kankomie.or.jp/spot/23730
+S19,鳥羽大庄屋かどや,spot,136.844520,34.476247,mainland,https://www.kankomie.or.jp/spot/22108
+S20,金胎寺,spot,136.843740,34.478956,mainland,https://www.kankomie.or.jp/spot/22244
+S21,赤崎神社,spot,136.845709,34.471523,mainland,https://www.kankomie.or.jp/spot/2948
+S22,安楽島海水浴場,spot,136.871645,34.465152,mainland,https://www.kankomie.or.jp/spot/3475
+S31,八幡神社（答志）,spot,136.904842,34.529161,toshijima,OSM node/8206057336
+S32,本誓寺（答志）,spot,136.900232,34.530243,toshijima,OSM node/8206026237
+S33,ブルーフィールド,spot,136.900497,34.536316,toshijima,https://www.iseshima-kanko.jp/spot/121122
+S34,和具サンシャインビーチ,spot,136.894882,34.523210,toshijima,https://www.iseshima-kanko.jp/spot/1566
+S35,九鬼嘉隆の胴塚,spot,136.902113,34.520921,toshijima,https://www.iseshima-kanko.jp/spot/1646
+S36,美多羅志神社,spot,136.899001,34.527172,toshijima,https://www.iseshima-kanko.jp/spot/1538
+S37,天望山レイフィールド,spot,136.884228,34.517977,toshijima,https://www.iseshima-kanko.jp/spot/1776

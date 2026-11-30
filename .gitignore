@@ -1,0 +1,19 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# raw open data (fetch with src/data_loader.py)
+data/raw/
+
+# large or transient outputs
+results/tables/_run_log*.txt
+results/tables/routes_baseline.json
+
+# local tooling
+.claude/
+
+# local-only material (archived notebooks etc.)
+local_archive/

@@ -1,0 +1,25 @@
+{
+  "pairs": 119,
+  "enumeration": {
+    "enumerated_pairs": 60,
+    "routes": 38583,
+    "shortest_match": 60,
+    "ride_match": 60,
+    "tour_match": 60,
+    "max_abs_diff_s": 0.0,
+    "seconds": 391
+  },
+  "checks": {
+    "revisit": 0,
+    "c1": 238,
+    "c2": 119,
+    "excluded_ok": 357,
+    "formula_ok": 238,
+    "not_worse": 238,
+    "routes_all_modes": 357,
+    "routes_ride_tour": 238,
+    "routes_tour": 119,
+    "formula_max_abs_err": 2.2737367544323206e-13
+  },
+  "pruning_identical": 357
+}
