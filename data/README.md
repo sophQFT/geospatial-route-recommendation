@@ -1,15 +1,17 @@
 # data/
 
-| フォルダ | 内容 | Git |
+| フォルダ | 内容 | Git 管理 |
 |---|---|---|
-| `raw/` | 各提供元から取得した生データ（OSM、国土数値情報 N13、道路交通センサス）。`src/data_loader.py` の取得関数で作る | 含めない |
-| `reference/` | 分析の再現に必要な ID 表・地点・道路の評価 | 含める |
+| `raw/` | 各提供元から取得した生データ（OSM、国土数値情報 N13、道路交通センサス）。`src/data_loader.py` の取得関数で作る | 対象外 |
+| `reference/` | 分析の再現に必要な ID 表・地点・道路の評価 | 管理対象 |
 
-## raw/ の作り方
+## 生データの取得方法
 
 ```bash
 uv run python -c "import sys; sys.path.insert(0, 'src'); import data_loader as D; D.fetch_all()"
 ```
+
+Overpass API の公開インスタンスには利用上限があるため、取得関数では取得結果を保存して再利用する。
 
 取得されるファイル
 
