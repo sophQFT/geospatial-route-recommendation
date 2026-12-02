@@ -41,5 +41,3 @@
 | `data/reference/road_ratings.csv` | 通りごとの観光・走行の評価（1〜3）、推薦除外・優先経由、根拠のメモ | **チームで実施した道路評価**（主に街路画像（ストリートビュー）・地図・規制速度など、道路そのものの公開情報をもとに人が判断） |
 | `data/reference/census_sections_toba.geojson` | 道路交通センサスの調査区間番号ごとの参照線（25 区間） | **チームメンバーが作成した道路交通マップから取り出した参照線**（作成方法の詳細は未確認） |
 | `data/reference/od_points.csv` | 出発地・目的地 | OSM と公開ページから作成（`scripts/build_od_points.py`） |
-
-> 公開前の確認事項：チーム作成物（`road_ratings.csv`・`census_sections_toba.geojson`）の公開について、作成に関わったメンバーの了承を得ること。
